@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Table</title>
+    <link rel="stylesheet" href="table_responsive.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Daftar Nilai Siswi</h1>
+
+        <div class="table-container">
+
+            <table>
+                <tr>
+                    <th>No.</th>
+                    <th>Nama Lengkap</th>
+                    <th>Kelas</th>
+                    <th>Nilai</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Nama Siswi 1</td>
+                    <td>9A</td>
+                    <td>90</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Nama Siswi 2</td>
+                    <td>9A</td>
+                    <td>85</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Nama Siswi 3</td>
+                    <td>9B</td>
+                    <td>88</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Nama Siswi 4</td>
+                    <td>9B</td>
+                    <td>92</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Nama Siswi 5</td>
+                    <td>9C</td>
+                    <td>87</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Nama Siswi 6</td>
+                    <td>9C</td>
+                    <td>89</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>Nama Siswi 7</td>
+                    <td>9A</td>
+                    <td>95</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Nama Siswi 8</td>
+                    <td>9B</td>
+                    <td>86</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td>Nama Siswi 9</td>
+                    <td>9C</td>
+                    <td>91</td>
+                </tr>
+
+                <tr>
+                    <td>10</td>
+                    <td>Nama Siswi 10</td>
+                    <td>9A</td>
+                    <td>93</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

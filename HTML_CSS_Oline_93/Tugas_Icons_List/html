@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Icons and List</title>
+    <link rel="stylesheet" href="icons_list.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Favorite Food and Drinks</h1>
+
+        <h2>My Favorite Icons</h2>
+
+        <div class="icons">
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-coffee"></i>
+            <i class="fas fa-smile"></i>
+            <i class="fas fa-music"></i>
+        </div>
+
+        <h2>Makanan</h2>
+
+        <ol class="food">
+            <li>Nasi Goreng</li>
+            <li>Ayam Penyet</li>
+            <li>Ayam Geprek</li>
+            <li>Kentang Goreng</li>
+            <li>Kentang Balado</li>
+        </ol>
+
+        <h2>Minuman</h2>
+
+        <ul class="drinks">
+            <li>Es Jeruk</li>
+            <li>Es Kelapa</li>
+            <li>Teh Manis</li>
+            <li>Air Mineral</li>
+            <li>Es Coklat</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

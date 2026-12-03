@@ -1,0 +1,34 @@
+
+body {
+    background-color: #fce4ec;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #9c2860;
+}
+
+table {
+    width: 600px;
+    height: 500px;
+    margin: 30px auto;
+    border: 5px solid red;
+    border-collapse: collapse;
+    background-color: blue;
+}
+
+td {
+    border: 4px solid red;
+    color: greenyellow;
+    font-size: 30px;
+    text-align: center;
+    background-color: blue;
+    padding: 10px;
+}
+
+td:hover {
+    background-color: turquoise;
+    color: yellow;
+    cursor: pointer;
+}

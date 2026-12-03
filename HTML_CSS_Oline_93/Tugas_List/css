@@ -1,0 +1,36 @@
+
+body {
+    background-color: darksalmon;
+    padding: 10px;
+    font-family: Georgia, serif;
+}
+
+h3 {
+    color: #57351f;
+}
+
+.buah {
+    background-color: blueviolet;
+    padding: 10px;
+}
+
+.buah li {
+    background-color: greenyellow;
+    margin: 4px;
+    padding: 5px;
+}
+
+.buah li:nth-child(5) {
+    background-color: goldenrod;
+}
+
+.lorem {
+    background-color: darkseagreen;
+    padding: 10px;
+}
+
+.lorem li {
+    background-color: pink;
+    margin: 5px;
+    padding: 5px;
+}

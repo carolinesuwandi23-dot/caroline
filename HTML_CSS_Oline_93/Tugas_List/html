@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daftar Buah-Buahan</title>
+    <link rel="stylesheet" href="Tugas_list.css">
+</head>
+
+<body>
+
+    <h3>Daftar Buah-Buahan</h3>
+
+    <ol class="buah">
+        <li>Jambu</li>
+        <li>Mangga</li>
+        <li>Pisang</li>
+        <li>Buah Naga</li>
+        <li>Stroberi</li>
+        <li>Durian</li>
+        <li>Apel</li>
+        <li>Pir</li>
+        <li>Pepaya</li>
+        <li>Jeruk</li>
+    </ol>
+
+    <h3>Lorem Ipsum</h3>
+
+    <ul class="lorem">
+        <li>Lorem ipsum dolor sit amet consectetur adipiscing elit. Fuga fugiat facere nesciunt.</li>
+        <li>Lorem ipsum dolor sit amet consectetur adipiscing elit. Fuga fugiat facere nesciunt.</li>
+        <li>Lorem ipsum dolor sit amet consectetur adipiscing elit. Fuga fugiat facere nesciunt.</li>
+        <li>Lorem ipsum dolor sit amet consectetur adipiscing elit. Fuga fugiat facere nesciunt.</li>
+    </ul>
+
+</body>
+</html>

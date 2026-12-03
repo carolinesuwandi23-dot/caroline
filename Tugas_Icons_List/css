@@ -1,0 +1,58 @@
+
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #b04c78;
+}
+
+h2 {
+    color: #9b5274;
+    border-bottom: 2px solid pink;
+    padding-bottom: 8px;
+}
+
+.icons {
+    text-align: center;
+    padding: 20px;
+}
+
+.icons i {
+    font-size: 40px;
+    color: #e75480;
+    margin: 15px;
+}
+
+.food {
+    list-style-type: upper-roman;
+    background-color: #ffe0e9;
+    padding: 25px 45px;
+}
+
+.drinks {
+    list-style-type: square;
+    background-color: #e0f0ff;
+    padding: 25px 45px;
+}
+
+.food li, .drinks li {
+    padding: 8px;
+    margin: 5px;
+}
+
+li:hover {
+    background-color: #ffc1d6;
+}

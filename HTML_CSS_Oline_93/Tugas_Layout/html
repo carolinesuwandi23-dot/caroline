@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Welcome to My Website</h1>
+        <p>A simple website using HTML and CSS</p>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <div class="topnav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="row">
+
+        <div class="column side">
+            <h2>About Me</h2>
+            <p>Hello! Welcome to my website.</p>
+            <p>This is my personal website.</p>
+        </div>
+
+        <div class="column middle">
+            <h2>My Hobbies</h2>
+            <p>I enjoy dancing, swimming, listening to music, and spending time with my friends.</p>
+
+            <h2>My Interests</h2>
+            <p>I am interested in learning new things, exploring creativity, and improving my skills.</p>
+        </div>
+
+        <div class="column side">
+            <h2>Fun Facts</h2>
+            <p>I love exploring new ideas and trying new activities.</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>Created by Me | 2026</p>
+    </div>
+
+</body>
+</html>
